@@ -4,6 +4,8 @@
  sudo chmod 700 *<br>
 `./runMe.sh  or ./runMe.sh > outerLog.txt 2>&1 & <br>
 
+scp root@178.62.239.18:~/tmp/other/PGParser_proper/PGParser/data/data*.zip .
+
 
 Previous instructions:
 ### Steps:

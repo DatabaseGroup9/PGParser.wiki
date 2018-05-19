@@ -2,7 +2,7 @@
 1. Clone the repository PGParser.
 2. Git Bash in PGParser directory: <br>
  sudo chmod 700 *<br>
-`./runMe.sh <br>
+`./runMe.sh  or ./runMe.sh > outerLog.txt 2>&1 & <br>
 
 
 Previous instructions:

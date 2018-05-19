@@ -1,5 +1,13 @@
 ### Steps:
 1. Clone the repository PGParser.
+2. Git Bash in PGParser directory: <br>
+ sudo chmod 700 *<br>
+`./runMe.sh <br>
+
+
+Previous instructions:
+### Steps:
+1. Clone the repository PGParser.
 2. Get the IP address 178.62.99.117.
 3. Git Bash in PGParser directory: <br>
 `./ fetch Files.sh [ip_address]` <br>
